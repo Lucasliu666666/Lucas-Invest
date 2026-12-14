@@ -1,0 +1,8 @@
+{
+  "name": "lucas-invest-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "美股投资工作台：按使用场景整理的行情、体检、计划与复盘工具（零依赖）",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

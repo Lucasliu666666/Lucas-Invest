@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>美股投资工作台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4e79'/%3E%3Cpath d='M7 22l6-7 4 4 8-10' stroke='%23fff' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#home">美股投资工作台</a>
+    <nav id="nav">
+      <a href="#market">今日市场</a>
+      <a href="#discover">找股票</a>
+      <a href="#stock">个股体检</a>
+      <a href="#plan">配置与买入计划</a>
+      <a href="#trade">下单前检查</a>
+      <a href="#review">交易复盘</a>
+    </nav>
+    <div class="tools">
+      <button class="ghost" id="colorBtn" title="切换涨跌颜色习惯"></button>
+      <a class="ghost" href="#sources">数据源</a>
+      <button class="ghost" id="refreshBtn" type="button" title="重新查询数据">刷新数据</button>
+    </div>
+  </div>
+</header>
+<main id="app"></main>
+<div id="lucas">LUCAS</div>
+<script src="core.js"></script>
+<script src="v-home.js"></script>
+<script src="v-market.js"></script>
+<script src="v-discover.js"></script>
+<script src="v-stock.js"></script>
+<script src="v-stock2.js"></script>
+<script src="v-plan.js"></script>
+<script src="v-plan2.js"></script>
+<script src="v-trade.js"></script>
+<script src="v-trade2.js"></script>
+<script src="v-review.js"></script>
+<script>App.start(); document.getElementById("refreshBtn").addEventListener("click", () => location.reload());</script>
+</body>
+</html>
